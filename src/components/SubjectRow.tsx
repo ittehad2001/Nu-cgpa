@@ -31,7 +31,7 @@ export function SubjectRow({ index, subject: s, t, lang, canRemove, onChange, on
         autoComplete="off"
         className="input row__name"
         value={s.name}
-        placeholder={t.subjectPh(n)}
+        placeholder={t.namePh}
         aria-label={`${t.subject} ${n}`}
         onChange={(e) => onChange({ name: e.target.value })}
       />

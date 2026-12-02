@@ -331,6 +331,7 @@ button {
 }
 .input::placeholder {
   color: var(--faint);
+  font-weight: 400;
 }
 .input:hover {
   border-color: var(--line-strong);
@@ -345,6 +346,12 @@ button {
   border-color: var(--danger);
 }
 
+.input--lg::placeholder {
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
 .input--lg {
   height: 48px;
   font-size: 20px;

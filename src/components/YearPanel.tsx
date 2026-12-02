@@ -75,7 +75,7 @@ export function YearPanel({ index, year, result, t, lang, dispatch }: Props) {
                 inputMode="decimal"
                 name={`y${index}-gpa`}
                 autoComplete="off"
-                placeholder="3.41"
+                placeholder={t.gpaPh}
                 value={year.quickGpa}
                 aria-invalid={quickGpaInvalid}
                 onChange={(e) =>
@@ -95,7 +95,7 @@ export function YearPanel({ index, year, result, t, lang, dispatch }: Props) {
                 inputMode="decimal"
                 name={`y${index}-credits`}
                 autoComplete="off"
-                placeholder="32"
+                placeholder={t.creditsPh}
                 value={year.quickCredits}
                 aria-invalid={quickCreditsInvalid}
                 onChange={(e) =>
@@ -170,7 +170,7 @@ export function YearPanel({ index, year, result, t, lang, dispatch }: Props) {
       <div className="equation" aria-live="polite">
         <span className="equation__label">{t.yearGpa}</span>
         {result.gpa === null ? (
-          <span className="equation__empty">{t.noData}</span>
+          <span className="equation__empty">{year.quick ? t.noDataQuick : t.noData}</span>
         ) : (
           <span className="equation__math">
             <span className="equation__term">{fmt(Number(tidy(result.points)), lang)}</span>
